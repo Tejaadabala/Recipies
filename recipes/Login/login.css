@@ -1,0 +1,34 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+form{
+    margin: auto;
+    padding :30px 50px 50px;
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+    gap: 10px;
+    margin-top: 50px;
+   height: 350px;
+   width: 320px;
+   border: 2px solid lightgray;
+   border-radius: 8px;
+   box-shadow: 3px 3px 3px rgb(230, 250, 98);
+}
+form input{
+    padding: 5px 50px 5px 10px;
+}
+form label{
+    font-weight: bold;
+}
+form button{
+    margin-top: 10px;
+    padding: 8px 10px;
+    background-color: rgb(51, 70, 238);
+    border: 0px;
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+}

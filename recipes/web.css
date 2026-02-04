@@ -1,0 +1,199 @@
+ *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background: linear-gradient(102deg,rgba(252, 111, 238, 1) 0%, rgba(87, 219, 255, 1) 35%, rgba(79, 232, 120, 1) 100%);}
+nav{
+    height: 80px;
+    width: 100%;
+    border: 0px solid grey;
+    /* margin: 2 auto; */
+    display: flex;
+    justify-content:space-evenly;
+    align-items: center;
+    /* border-radius: 20px;   */
+    background-color: rgb(4, 65, 4);
+    box-shadow: 0px 0px 10px rgb(15, 215, 245);
+}
+#navigation_option{
+    display: flex;
+    gap: 10px;
+    font-size: 20px;
+    font-weight: bold;
+}
+#navigation_option a{
+    text-decoration: none;
+    color: black;
+}
+#search_box{
+    width: 300px;
+    height: 35px;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 15px;
+    border: 1px solid black;
+    background-color: white;
+}
+#search_box input{
+    width: 200px;
+    padding: 0px 0px 0px 20px;
+    border: none;
+    outline: none;
+    font-size: 20px;
+    border-radius: 15px;
+}
+#search_logo{
+    height: 35px;
+    width: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: blueviolet;
+    border-radius: 0 15px 15px 0;
+    color: white;
+    font-size: 18px;
+}
+nav #logo>h1{
+    font-size: 30px;
+    font-weight: 700;
+    color: white;
+}
+nav #logo>h1::first-letter{
+    color: rgb(225, 240, 11);
+    font-size: 35px;
+}
+#navigation_option a{
+    color: white;
+}
+a::after{
+    content: "";
+    position: relative;
+    bottom: 0;
+    left: 0;
+    width: 0%;
+    height: 3px;
+    background-color: blue;
+    transition: width 0.5s ease;
+}
+a:hover::after{
+    width: 100%;
+}
+#search_box:focus-within{
+    box-shadow: 0 0 10px rgb(39, 8, 243);
+}
+#cart .bi{
+    font-size: 25px;
+}
+.bi-cart{
+    color: white;
+    font-size: 20px;
+}
+
+#recipeContainer{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 50px;
+}
+#recipeContainer main{
+    padding-top: 10px;
+    height: 300px;
+    width: 300px;
+    border: 2px solid;
+    background-color: rgb(164, 14, 184);
+    border-radius: 10px;
+    margin-bottom: 20px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0px 0px 10px rgb(129, 253, 5);
+}
+#recipeContainer main img{
+    height: 200px;
+    border-radius: 20px;
+    transition: scale 5s linear;
+}
+#recipeContainer main img:hover{
+    transform: scale(1.2);
+}
+#recipeContainer main h3{
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+#description1{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background-color: rgb(218, 250, 38);
+    padding:5px 10px 10px;
+}
+#description2{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    background-color: rgb(218, 250, 38);
+    padding: 0 0 30px 30px;
+    border-radius: 0 0 10px 10px;
+}
+#description2 button{
+    background-color: rgb(90, 10, 147);
+    color: white;
+    border-radius: 3px;
+    padding: 1px 10px;
+}
+#groups{
+    height: 30px;
+    width: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    display: none;
+}
+#groups span{
+    display: block;
+    background-color: black;
+    height: 2px;
+    width: 30px;
+}
+#hamburger{
+    display: none;
+}
+@media (max-width:750px){
+    #navigation_option div,#search_box,#cart{
+        display: none;
+    }
+    #hamburger:checked ~ #navigation_option div,
+    #hamburger:checked ~ #search_box,
+    #hamburger:checked ~ #cart{
+        display: flex;
+    }
+    #groups{
+        display: flex;
+    }
+    nav{
+        width: 90%;
+        height: auto;
+        padding: 15px 30px 0 30px;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+    #navigation_option{
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+    }
+    #search_box{
+        margin-left: 100px;
+        margin-right: 50px;
+    }
+    #search_box input{
+        width: 85%;
+        font-size: 16px;
+    }
+    #cart{
+        width: 100%;
+        padding-left: 120px;
+    }
+}

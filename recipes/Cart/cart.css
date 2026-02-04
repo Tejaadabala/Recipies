@@ -1,0 +1,57 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.recipe-info{
+    display: flex;
+    justify-content: center;
+    /* margin-bottom: 50px; */
+}
+#rec{
+    background-color: rgb(146, 248, 170);
+    margin: 5px 0;
+    padding: 0 20px;
+    width: 900px;
+    height: 450px;
+    border: 2px solid gray;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    font-size: 15px;
+}
+#rec img{
+    height: 200px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 20px rgb(9, 141, 242);
+}
+#rec h3{
+    margin-top: 20px;
+}
+#rec p{
+    margin-top: 10px;
+}
+#remove{
+    padding: 5px 10px;
+    height: 30px;
+    background-color: rgb(251, 55, 55);
+    border: 0px solid;
+    border-radius: 5px;
+}
+
+#pay{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 10px 0px 50px 500px;
+}
+#pay button{
+    padding: 2px 15px;
+    height: 30px;
+    background-color: darkgreen;
+    color: white;
+    border: 0px solid;
+    border-radius: 5px;
+}
